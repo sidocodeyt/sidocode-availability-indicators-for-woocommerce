@@ -1,0 +1,23 @@
+# Dependencies
+/node_modules/
+/vendor/
+
+# Build artifacts
+/sidocode-availability-indicators-for-woocommerce.zip
+
+# OS/IDE Specific
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and temp files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+composer.phar
+.serverless/
+.fusebox/
+.dynamodb/
+.tern-port
